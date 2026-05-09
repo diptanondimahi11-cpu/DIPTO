@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon | Booking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🏨 Grand Horizon Manager</h1>
+            <p>Seamless room management & booking</p>
+        </header>
+
+        <main class="grid">
+            <!-- Booking Form -->
+            <section class="card">
+                <h2>New Reservation</h2>
+                <form id="bookingForm">
+                    <div class="input-group">
+                        <label>Guest Name</label>
+                        <input type="text" id="guestName" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Room Type</label>
+                        <select id="roomType">
+                            <option value="Standard" data-price="100">Standard ($100/nt)</option>
+                            <option value="Deluxe" data-price="200">Deluxe ($200/nt)</option>
+                            <option value="Suite" data-price="450">Suite ($450/nt)</option>
+                        </select>
+                    </div>
+
+                    <div class="row">
+                        <div class="input-group">
+                            <label>Check-In</label>
+                            <input type="date" id="checkIn" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Check-Out</label>
+                            <input type="date" id="checkOut" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Confirm Booking</button>
+                </form>
+            </section>
+
+            <!-- Booking List -->
+            <section class="card">
+                <h2>Current Bookings</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Guest</th>
+                                <th>Room</th>
+                                <th>Nights</th>
+                                <th>Total</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="bookingLog">
+                            <!-- JS will inject rows here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
